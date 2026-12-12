@@ -1,0 +1,370 @@
+{
+ "menu": {
+  "menus": {
+   "items": [
+    {
+     "name": "브루드 커피 ",
+     "price": 4500
+    },
+    {
+     "name": "카푸치노",
+     "price": 5200
+    }
+   ],
+   "items_updated_at": "2026-10-21 15:07:18",
+   "menu_type": "FOOD"
+  }
+ },
+ "visitor": {
+  "sunday_uv": [
+   -1,
+   -1
+  ],
+  "monday_uv": [
+   -1,
+   -1
+  ],
+  "tuesday_uv": [
+   -1,
+   -1
+  ],
+  "wednesday_uv": [
+   -1,
+   -1
+  ],
+  "thursday_uv": [
+   -1,
+   -1
+  ],
+  "friday_uv": [
+   -1,
+   -1
+  ],
+  "saturday_uv": [
+   -1,
+   -1
+  ],
+  "max_uv": 440,
+  "updated_at": "2026-12-12 01:33:27"
+ },
+ "benefits": {
+  "all_coupons": [
+   {
+    "guide_text": "가짜 쿠폰 안내 15",
+    "contents": "가짜 쿠폰 16",
+    "benefit_info": {
+     "benefit_text": "가짜 혜택 17"
+    },
+    "out_link1": {
+     "url": "https://example.invalid/1"
+    },
+    "benefit_condition": {
+     "service_start_dttm": "26.11.10",
+     "service_end_dttm": "29.12.31"
+    },
+    "service_group_name": "카카오페이"
+   },
+   {
+    "guide_text": "가짜 쿠폰 안내 18",
+    "contents": "가짜 쿠폰 19",
+    "benefit_info": {
+     "benefit_text": "가짜 혜택 20"
+    },
+    "out_link1": {
+     "url": "https://example.invalid/2"
+    },
+    "benefit_condition": {
+     "service_start_dttm": "26.11.23",
+     "service_end_dttm": "39.12.31"
+    },
+    "service_group_name": "카카오페이"
+   }
+  ]
+ },
+ "ai_mate": {
+  "summary": {
+   "title": "가짜 요약 10",
+   "contents": []
+  },
+  "bottom_sheet": {
+   "summary": "가짜 설명 3"
+  },
+  "blog_summaries": [
+   {
+    "title": "분위기",
+    "keywords": [
+     "가짜 키워드 11",
+     "가짜 키워드 12"
+    ]
+   },
+   {
+    "title": "방문 목적",
+    "keywords": [
+     "가짜 키워드 13",
+     "가짜 키워드 14"
+    ]
+   }
+  ],
+  "price_level": {
+   "symbol": "₩"
+  }
+ },
+ "restrict": {
+  "blog": {
+   "is_restrict": false
+  },
+  "review_read": {
+   "is_restrict": false
+  },
+  "photo": {
+   "is_restrict": false
+  },
+  "ranking": {
+   "is_restrict": false
+  }
+ },
+ "summary": {
+  "confirm_id": "35026031",
+  "name": "스타벅스 강남R점",
+  "status": "Y",
+  "category": {
+   "name1": "음식점",
+   "name2": "카페",
+   "name3": "커피전문점",
+   "name4": "스타벅스"
+  },
+  "point": {
+   "lon": 127.0284434191808,
+   "lat": 37.49767447099885
+  },
+  "address": {
+   "disp": "가짜 설명 4",
+   "jibun": "역삼동 825",
+   "road": "서울 강남구 강남대로 390 미진프라자 1층 101호",
+   "base_zone_no": "06232"
+  },
+  "road_view": {
+   "point": {
+    "lon": 127.02825344267886,
+    "lat": 37.497696140741525
+   }
+  },
+  "regions": [
+   {
+    "depth": 1,
+    "id": "I",
+    "name": "서울"
+   },
+   {
+    "depth": 2,
+    "id": "I1000",
+    "name": "강남구"
+   },
+   {
+    "depth": 3,
+    "id": "I10000900",
+    "name": "역삼동"
+   }
+  ],
+  "homepages": [
+   "https://example.invalid/5"
+  ],
+  "related_links": {
+   "primary_links": [
+    {
+     "url": "https://example.invalid/6"
+    }
+   ]
+  },
+  "phone_numbers": [
+   {
+    "tel": "1522-3232"
+   }
+  ],
+  "payments": [
+   {
+    "image_keyword": "카카오페이"
+   }
+  ],
+  "main_photo_url": "가짜 설명 7"
+ },
+ "biz_connects": [
+  {
+   "connect_type": "BENEFIT"
+  }
+ ],
+ "open_hours": {
+  "headline": {
+   "code": "OPEN",
+   "display_text": "영업 중",
+   "display_text_info": "22:00 까지"
+  },
+  "week_from_today": {
+   "week_periods": [
+    {
+     "days": [
+      {
+       "day_of_the_week_desc": "토(12/12)",
+       "on_days": {
+        "start_end_time_desc": "07:00 ~ 22:00"
+       }
+      },
+      {
+       "day_of_the_week_desc": "일(12/13)",
+       "on_days": {
+        "start_end_time_desc": "07:00 ~ 22:00"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "photos": {
+  "counts": {
+   "total": 781,
+   "mystore": 0,
+   "vendor": 0,
+   "vod": 0,
+   "kakaomap_review": 23,
+   "food": 31,
+   "indoor": 130,
+   "outdoor": 29,
+   "menu": 0
+  }
+ },
+ "blog_review": {
+  "review_count": 215
+ },
+ "kakaomap_review": {
+  "score_set": {
+   "review_count": 140,
+   "total_score": 569,
+   "average_score": 4.1,
+   "photo_count": 23,
+   "strength_counts": [
+    {
+     "id": 3,
+     "count": 28
+    },
+    {
+     "id": 2,
+     "count": 26
+    }
+   ]
+  },
+  "strength_description": [
+   {
+    "id": 5,
+    "name": "맛"
+   },
+   {
+    "id": 1,
+    "name": "가성비"
+   }
+  ]
+ },
+ "find_way": {
+  "subway": {
+   "station_simple_name": "강남역",
+   "exit_num": "1",
+   "to_exit_distance": 88,
+   "subway_list": [
+    {
+     "subway_line_icon_name": "2"
+    },
+    {
+     "subway_line_icon_name": "신분당"
+    }
+   ],
+   "to_exit_minute": 2
+  }
+ },
+ "navi_guides": [
+  {
+   "name": "주차장",
+   "type": "PARKING",
+   "point": {
+    "lon": 127.02832924211,
+    "lat": 37.4977800963822
+   }
+  },
+  {
+   "name": "입구",
+   "point": {
+    "lon": 127.028428255775,
+    "lat": 37.4979467587853
+   }
+  }
+ ],
+ "trend_rank": {},
+ "place_add_info": {
+  "facilities": {
+   "is_parking": false,
+   "is_pet": false,
+   "is_fordisabled": true,
+   "is_smokingroom": false
+  },
+  "store_facility_icons": [
+   {
+    "text": "휠체어사용"
+   }
+  ],
+  "tags": [
+   "스타벅스리저브",
+   "이동약자접근"
+  ],
+  "simple_parking_infos": {
+   "texts": [
+    "주차장 없음"
+   ],
+   "summary": "주차 불가, 인근 유료 주차장 정보 사전 확인"
+  },
+  "full_detail_infos": [
+   {
+    "title": "주차 정보",
+    "summary": "주차 불가, 인근 유료 주차장 정보 사전 확인",
+    "items": [
+     {
+      "icon": {
+       "text": "주차장 없음"
+      },
+      "contents": [
+       {
+        "label": "주차장 없음"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "상세 정보",
+    "items": [
+     {
+      "icon": {
+       "text": "결제 방식"
+      },
+      "contents": [
+       {
+        "label": "카카오페이"
+       }
+      ]
+     },
+     {
+      "icon": {
+       "text": "장소키워드"
+      },
+      "contents": [
+       {
+        "label": "스타벅스리저브"
+       },
+       {
+        "label": "이동약자접근"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

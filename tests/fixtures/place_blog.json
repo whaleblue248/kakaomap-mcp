@@ -1,0 +1,82 @@
+{
+ "review_count": 1634,
+ "reviews": [
+  {
+   "confirm_id": "8025375",
+   "review_id": "900000001",
+   "title": "가짜 글 1",
+   "contents": "가짜 글 2",
+   "registered_at": "2026-12-02 00:00:00",
+   "author": "FAKE_BLOGGER_NAME",
+   "origin_url": "https://example.invalid/origin_url/3",
+   "photo_count": 7,
+   "photos": [
+    {
+     "url": "https://example.invalid/url/4",
+     "photo_id": 900000002
+    },
+    {
+     "url": "https://example.invalid/url/5",
+     "photo_id": 900000003
+    },
+    {
+     "url": "https://example.invalid/url/6",
+     "photo_id": 900000004
+    }
+   ]
+  },
+  {
+   "confirm_id": "8025375",
+   "review_id": "900000005",
+   "title": "가짜 글 7",
+   "contents": "가짜 글 8",
+   "registered_at": "2026-12-01 00:00:00",
+   "author": "FAKE_BLOGGER_NAME",
+   "origin_url": "https://example.invalid/origin_url/9",
+   "photo_count": 4,
+   "photos": [
+    {
+     "url": "https://example.invalid/url/10",
+     "photo_id": 900000006
+    },
+    {
+     "url": "https://example.invalid/url/11",
+     "photo_id": 900000007
+    },
+    {
+     "url": "https://example.invalid/url/12",
+     "photo_id": 900000008
+    }
+   ]
+  },
+  {
+   "confirm_id": "8025375",
+   "review_id": "900000009",
+   "title": "가짜 글 13",
+   "contents": "가짜 글 14",
+   "registered_at": "2026-11-30 00:00:00",
+   "author": "FAKE_BLOGGER_NAME",
+   "origin_url": "https://example.invalid/origin_url/15",
+   "photo_count": 9,
+   "photos": [
+    {
+     "url": "https://example.invalid/url/16",
+     "photo_id": 900000010
+    },
+    {
+     "url": "https://example.invalid/url/17",
+     "photo_id": 900000011
+    },
+    {
+     "url": "https://example.invalid/url/18",
+     "photo_id": 900000012
+    }
+   ]
+  }
+ ],
+ "current_review_count": 10,
+ "last_review_id": "900000099",
+ "last_registered_at": "2026-11-29 00:00:00",
+ "requested_page_size": 10,
+ "requested_page": 2
+}

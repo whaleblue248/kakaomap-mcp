@@ -1,0 +1,412 @@
+{
+ "menu": {
+  "menus": {
+   "photos": [
+    {},
+    {}
+   ],
+   "items": [
+    {
+     "name": "불고기 (1인분)",
+     "price": 46000,
+     "is_recommend": false,
+     "recommend_reasons": [
+      "풍부한 육즙과 고기 질",
+      "평양냉면과 함께 즐기는 조합"
+     ]
+    },
+    {
+     "name": "전통평양냉면",
+     "price": 18000,
+     "is_recommend": false,
+     "recommend_reasons": [
+      "담백하고 깊은 육수맛",
+      "은은한 메밀향 면발"
+     ]
+    }
+   ],
+   "items_updated_at": "2026-07-08 14:14:28",
+   "menu_type": "FOOD"
+  }
+ },
+ "visitor": {
+  "sunday_uv": [
+   -1,
+   -1
+  ],
+  "monday_uv": [
+   -1,
+   -1
+  ],
+  "tuesday_uv": [
+   -1,
+   -1
+  ],
+  "wednesday_uv": [
+   -1,
+   -1
+  ],
+  "thursday_uv": [
+   -1,
+   -1
+  ],
+  "friday_uv": [
+   -1,
+   -1
+  ],
+  "saturday_uv": [
+   -1,
+   -1
+  ],
+  "max_uv": 9062,
+  "updated_at": "2026-12-12 01:29:26"
+ },
+ "themes": [
+  {
+   "title": "가짜 테마 7",
+   "description": "가짜 설명 8",
+   "view_count": 1000,
+   "places": [
+    {
+     "confirm_id": "8025375",
+     "name": "우래옥 본점",
+     "review_score": 4.1,
+     "review_count": 1731
+    },
+    {
+     "confirm_id": "27584230",
+     "name": "진미평양냉면 별관",
+     "review_score": 3.8,
+     "review_count": 701
+    }
+   ]
+  },
+  {
+   "title": "가짜 테마 8",
+   "description": "가짜 설명 t9",
+   "view_count": 1000,
+   "places": [
+    {
+     "confirm_id": "8025375",
+     "name": "우래옥 본점",
+     "review_score": 4.1,
+     "review_count": 1731
+    },
+    {
+     "confirm_id": "11547525",
+     "name": "우진해장국",
+     "review_score": 3.9,
+     "review_count": 1763
+    }
+   ]
+  }
+ ],
+ "ai_mate": {
+  "summary": {
+   "title": "가짜 요약 1",
+   "contents": [
+    "가짜 요약 2",
+    "가짜 요약 3"
+   ]
+  },
+  "bottom_sheet": {
+   "summary": "가짜 설명 9"
+  },
+  "blog_summaries": [
+   {
+    "title": "분위기",
+    "keywords": [
+     "가짜 키워드 4",
+     "가짜 키워드 5"
+    ]
+   },
+   {
+    "title": "방문 목적",
+    "keywords": [
+     "가짜 키워드 6"
+    ]
+   }
+  ],
+  "price_level": {
+   "symbol": "₩₩₩"
+  }
+ },
+ "restrict": {
+  "blog": {
+   "is_restrict": false
+  },
+  "review_read": {
+   "is_restrict": false
+  },
+  "photo": {
+   "is_restrict": false
+  },
+  "ranking": {
+   "is_restrict": false
+  }
+ },
+ "summary": {
+  "confirm_id": "8025375",
+  "name": "우래옥 본점",
+  "status": "Y",
+  "category": {
+   "name1": "음식점",
+   "name2": "한식",
+   "name3": "냉면"
+  },
+  "point": {
+   "lon": 126.99871865898974,
+   "lat": 37.56821185731751
+  },
+  "address": {
+   "disp": "서울 중구 창경궁로 62-29 1-2층 (주교동)",
+   "jibun": "주교동 118-1",
+   "road": "서울 중구 창경궁로 62-29 1-2층",
+   "base_zone_no": "04546"
+  },
+  "road_view": {
+   "point": {
+    "lon": 126.99870507880183,
+    "lat": 37.568042469976746
+   }
+  },
+  "regions": [
+   {
+    "depth": 1,
+    "id": "I",
+    "name": "서울"
+   },
+   {
+    "depth": 2,
+    "id": "I1023",
+    "name": "중구"
+   },
+   {
+    "depth": 3,
+    "id": "I10233500",
+    "name": "주교동"
+   }
+  ],
+  "phone_numbers": [
+   {
+    "tel": "02-2265-0151"
+   },
+   {
+    "tel": "02-2265-0152"
+   }
+  ],
+  "payments": [],
+  "main_photo_url": "가짜 설명 10"
+ },
+ "open_hours": {
+  "headline": {
+   "code": "OPEN",
+   "display_text": "영업 중",
+   "display_text_info": "21:00 까지"
+  },
+  "headline_addition": {},
+  "week_from_today": {
+   "business_hours_desc": "브레이크타임 2층 해당 ",
+   "week_periods": [
+    {
+     "days": [
+      {
+       "day_of_the_week_desc": "토(12/12)",
+       "on_days": {
+        "start_end_time_desc": "11:30 ~ 21:00"
+       }
+      },
+      {
+       "day_of_the_week_desc": "일(12/13)",
+       "on_days": {
+        "start_end_time_desc": "11:30 ~ 21:00"
+       }
+      }
+     ]
+    },
+    {
+     "days": [
+      {
+       "day_of_the_week_desc": "월(12/14)"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "photos": {
+  "counts": {
+   "total": 2271,
+   "mystore": 0,
+   "vendor": 4,
+   "vod": 3,
+   "kakaomap_review": 1075,
+   "food": 741,
+   "indoor": 152,
+   "outdoor": 221,
+   "menu": 40
+  }
+ },
+ "blog_review": {
+  "review_count": 1634
+ },
+ "kakaomap_review": {
+  "score_set": {
+   "review_count": 1731,
+   "total_score": 7023,
+   "average_score": 4.1,
+   "photo_count": 1075,
+   "strength_counts": [
+    {
+     "id": 5,
+     "count": 589
+    },
+    {
+     "id": 2,
+     "count": 232
+    }
+   ]
+  },
+  "strength_description": [
+   {
+    "id": 5,
+    "name": "맛"
+   },
+   {
+    "id": 1,
+    "name": "가성비"
+   }
+  ]
+ },
+ "find_way": {
+  "subway": {
+   "station_simple_name": "을지로4가역",
+   "exit_num": "4",
+   "to_exit_distance": 90,
+   "subway_list": [
+    {
+     "subway_line_icon_name": "2"
+    },
+    {
+     "subway_line_icon_name": "5"
+    }
+   ],
+   "to_exit_minute": 2
+  }
+ },
+ "trend_rank": {
+  "menu_rank": {
+   "name": "국밥",
+   "rank": 1
+  },
+  "display_text": "중구 국밥 인기 맛집"
+ },
+ "place_badge": [
+  {
+   "text": "중구 국밥 인기 맛집"
+  }
+ ],
+ "place_add_info": {
+  "facilities": {
+   "is_parking": true,
+   "is_pet": false,
+   "is_fordisabled": true,
+   "is_kidzone": false,
+   "is_smokingroom": false
+  },
+  "store_facility_icons": [
+   {
+    "text": "무료주차"
+   },
+   {
+    "text": "휠체어사용"
+   }
+  ],
+  "tags": [
+   "서울미식100선",
+   "이동약자접근"
+  ],
+  "simple_parking_infos": {
+   "texts": [
+    "유료 주차",
+    "발렛파킹"
+   ],
+   "summary": "가짜 설명 11"
+  },
+  "full_detail_infos": [
+   {
+    "title": "주차 정보",
+    "summary": "가짜 설명 12",
+    "items": [
+     {
+      "icon": {
+       "text": "주차 가능"
+      },
+      "tags": {
+       "text": "유료"
+      },
+      "contents": [
+       {
+        "label": "주차 가능"
+       }
+      ]
+     },
+     {
+      "icon": {
+       "text": "발렛파킹"
+      },
+      "contents": [
+       {
+        "label": "발렛파킹"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "어린이 옵션",
+    "summary": "유아 의자 제공, 유아 전용 식기 구비",
+    "items": [
+     {
+      "icon": {
+       "text": "유아의자"
+      },
+      "contents": [
+       {
+        "label": "유아의자"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "simple_detail_infos": [
+   {
+    "text": "프라이빗룸"
+   },
+   {
+    "text": "콜키지 부과"
+   }
+  ]
+ },
+ "award_trend_rank": [
+  {
+   "title": "2025 트렌드랭킹 서울 TOP 100"
+  },
+  {
+   "title": "2024 트렌드랭킹 서울 TOP 100"
+  }
+ ],
+ "certification_infos": [
+  {
+   "title": "2025 트렌드랭킹 서울 TOP 100",
+   "source_name": "카카오맵",
+   "source_link": "I"
+  },
+  {
+   "title": "2024 트렌드랭킹 서울 TOP 100",
+   "source_name": "카카오맵",
+   "source_link": "I"
+  }
+ ]
+}

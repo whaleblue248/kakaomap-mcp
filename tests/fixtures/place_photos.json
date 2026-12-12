@@ -1,0 +1,110 @@
+{
+ "request": {
+  "page": 1
+ },
+ "has_next": true,
+ "counts": {
+  "total": 2271,
+  "mystore": 0,
+  "vendor": 4,
+  "vod": 3,
+  "kakaomap_review": 1075,
+  "food": 741,
+  "indoor": 152,
+  "outdoor": 221,
+  "menu": 40
+ },
+ "place_name": "우래옥 본점",
+ "photos": [
+  {
+   "confirm_id": "8025375",
+   "url": "https://example.invalid/url/1",
+   "type": "KMAPREVIEW",
+   "photo_id": 900000013,
+   "review_id": 900000014,
+   "registered_at": "2026-12-07 00:00:00",
+   "updated_at": "2026-12-07 00:00:00",
+   "kakaomap_review_photo_meta": {
+    "owner": {
+     "map_user_id": "FAKE_USER_ID_123",
+     "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+     "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "timeline_level": {
+      "badge": "FAKE_BADGE",
+      "now_level": 7
+     },
+     "review_count": 999,
+     "follower_count": 555,
+     "average_score": 4.9,
+     "profile_status": "OPEN",
+     "is_following": false
+    }
+   },
+   "title": "가짜 글 2",
+   "media_type": "PHOTO",
+   "ui_type": "PROFILE",
+   "duration": 0
+  },
+  {
+   "confirm_id": "8025375",
+   "url": "https://example.invalid/url/3",
+   "type": "KMAPREVIEW",
+   "photo_id": 900000015,
+   "review_id": 900000016,
+   "registered_at": "2026-11-12 00:00:00",
+   "updated_at": "2026-11-12 00:00:00",
+   "kakaomap_review_photo_meta": {
+    "owner": {
+     "map_user_id": "FAKE_USER_ID_123",
+     "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+     "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "timeline_level": {
+      "badge": "FAKE_BADGE",
+      "now_level": 7
+     },
+     "review_count": 999,
+     "follower_count": 555,
+     "average_score": 4.9,
+     "profile_status": "OPEN",
+     "is_following": false
+    }
+   },
+   "title": "가짜 글 4",
+   "media_type": "PHOTO",
+   "ui_type": "PROFILE",
+   "duration": 0
+  },
+  {
+   "confirm_id": "8025375",
+   "url": "https://example.invalid/url/5",
+   "type": "KMAPREVIEW",
+   "photo_id": 900000017,
+   "review_id": 900000018,
+   "registered_at": "2026-11-05 00:00:00",
+   "updated_at": "2026-11-05 00:00:00",
+   "kakaomap_review_photo_meta": {
+    "owner": {
+     "map_user_id": "FAKE_USER_ID_123",
+     "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+     "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "timeline_level": {
+      "badge": "FAKE_BADGE",
+      "now_level": 7
+     },
+     "review_count": 999,
+     "follower_count": 555,
+     "average_score": 4.9,
+     "profile_status": "OPEN",
+     "is_following": false
+    }
+   },
+   "title": "가짜 글 6",
+   "media_type": "PHOTO",
+   "ui_type": "PROFILE",
+   "duration": 0
+  }
+ ]
+}

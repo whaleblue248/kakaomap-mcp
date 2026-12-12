@@ -1,0 +1,43 @@
+{
+ "meta": {
+  "total_count": 1,
+  "pageable_count": 1,
+  "is_end": true
+ },
+ "documents": [
+  {
+   "address_name": "서울 중구 주교동 118-1",
+   "address_type": "REGION_ADDR",
+   "x": "126.9987",
+   "y": "37.5682",
+   "address": {
+    "address_name": "서울 중구 주교동 118-1",
+    "region_1depth_name": "서울",
+    "region_2depth_name": "중구",
+    "region_3depth_name": "주교동",
+    "region_3depth_h_name": "을지로동",
+    "h_code": "1114060500",
+    "b_code": "1114016200",
+    "mountain_yn": "N",
+    "main_address_no": "118",
+    "sub_address_no": "1",
+    "x": "126.9987",
+    "y": "37.5682"
+   },
+   "road_address": {
+    "address_name": "서울 중구 창경궁로 62-29",
+    "region_1depth_name": "서울",
+    "region_2depth_name": "중구",
+    "region_3depth_name": "주교동",
+    "road_name": "창경궁로",
+    "underground_yn": "N",
+    "main_building_no": "62",
+    "sub_building_no": "29",
+    "building_name": "",
+    "zone_no": "04546",
+    "x": "126.9987",
+    "y": "37.5682"
+   }
+  }
+ ]
+}

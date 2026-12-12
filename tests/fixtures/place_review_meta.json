@@ -1,0 +1,47 @@
+{
+ "place": {
+  "confirm_id": "8025375",
+  "place_name": "우래옥 본점",
+  "point": {
+   "lon": 126.99871865898974,
+   "lat": 37.56821185731751
+  }
+ },
+ "timeline_score_table": {
+  "act_review": {
+   "event": 0,
+   "place_banner": [
+    {
+     "title": "사진/영상 등록",
+     "score": 3
+    },
+    {
+     "title": "글 작성",
+     "score": 2
+    }
+   ]
+  }
+ },
+ "restrict": {
+  "is_restrict": true,
+  "code": "NOT_LOGIN_USER",
+  "message": "로그인 유저가 아닙니다."
+ },
+ "strength_description": [
+  {
+   "id": 5,
+   "name": "맛",
+   "icon_url": "https://t1.kakaocdn.net/kakaomap_mobile/android/icon_review_delicious.png"
+  },
+  {
+   "id": 1,
+   "name": "가성비",
+   "icon_url": "https://t1.kakaocdn.net/kakaomap_mobile/android/icon_review_money.png"
+  },
+  {
+   "id": 2,
+   "name": "친절",
+   "icon_url": "https://t1.kakaocdn.net/kakaomap_mobile/android/icon_review_kind.png"
+  }
+ ]
+}

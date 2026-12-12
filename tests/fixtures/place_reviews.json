@@ -1,0 +1,320 @@
+{
+ "score_set": {
+  "review_count": 1731,
+  "total_score": 7023,
+  "average_score": 4.1,
+  "strength_counts": [
+   {
+    "id": 5,
+    "count": 589
+   },
+   {
+    "id": 2,
+    "count": 232
+   },
+   {
+    "id": 3,
+    "count": 215
+   }
+  ],
+  "strength_uv": 624
+ },
+ "strength_description": [
+  {
+   "id": 5,
+   "name": "맛",
+   "icon_url": "https://t1.kakaocdn.net/kakaomap_mobile/android/icon_review_delicious.png"
+  },
+  {
+   "id": 1,
+   "name": "가성비",
+   "icon_url": "https://t1.kakaocdn.net/kakaomap_mobile/android/icon_review_money.png"
+  },
+  {
+   "id": 2,
+   "name": "친절",
+   "icon_url": "https://t1.kakaocdn.net/kakaomap_mobile/android/icon_review_kind.png"
+  }
+ ],
+ "reviews": [
+  {
+   "review_id": 900000019,
+   "star_rating": 5,
+   "contents": "가짜 글 1",
+   "photo_count": 10,
+   "photos": [
+    {
+     "url": "https://example.invalid/url/2",
+     "photo_id": 900000020,
+     "media_type": "PHOTO",
+     "status": "S",
+     "ui_type": "PROFILE",
+     "duration": 0,
+     "review_id": 900000021,
+     "updated_at": "2025-09-27 00:00:00",
+     "meta": {
+      "owner": {
+       "map_user_id": "FAKE_USER_ID_123",
+       "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+       "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "timeline_level": {
+        "badge": "FAKE_BADGE",
+        "now_level": 7
+       },
+       "review_count": 999,
+       "follower_count": 555,
+       "average_score": 4.9,
+       "profile_status": "OPEN",
+       "is_following": false
+      },
+      "is_liked_by_me": false,
+      "view_count": 829,
+      "like_count": 1,
+      "near": false,
+      "place": {
+       "confirm_id": "8025375",
+       "place_name": "우래옥 본점"
+      }
+     }
+    },
+    {
+     "url": "https://example.invalid/url/3",
+     "photo_id": 900000022,
+     "media_type": "PHOTO",
+     "status": "S",
+     "ui_type": "PROFILE",
+     "duration": 0,
+     "review_id": 900000023,
+     "updated_at": "2025-09-27 00:00:00",
+     "meta": {
+      "owner": {
+       "map_user_id": "FAKE_USER_ID_123",
+       "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+       "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "timeline_level": {
+        "badge": "FAKE_BADGE",
+        "now_level": 7
+       },
+       "review_count": 999,
+       "follower_count": 555,
+       "average_score": 4.9,
+       "profile_status": "OPEN",
+       "is_following": false
+      },
+      "is_liked_by_me": false,
+      "view_count": 678,
+      "like_count": 0,
+      "near": false,
+      "place": {
+       "confirm_id": "8025375",
+       "place_name": "우래옥 본점"
+      }
+     }
+    },
+    {
+     "url": "https://example.invalid/url/4",
+     "photo_id": 900000024,
+     "media_type": "PHOTO",
+     "status": "S",
+     "ui_type": "PROFILE",
+     "duration": 0,
+     "review_id": 900000025,
+     "updated_at": "2025-09-27 00:00:00",
+     "meta": {
+      "owner": {
+       "map_user_id": "FAKE_USER_ID_123",
+       "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+       "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "timeline_level": {
+        "badge": "FAKE_BADGE",
+        "now_level": 7
+       },
+       "review_count": 999,
+       "follower_count": 555,
+       "average_score": 4.9,
+       "profile_status": "OPEN",
+       "is_following": false
+      },
+      "is_liked_by_me": false,
+      "view_count": 632,
+      "like_count": 0,
+      "near": false,
+      "place": {
+       "confirm_id": "8025375",
+       "place_name": "우래옥 본점"
+      }
+     }
+    }
+   ],
+   "status": "S",
+   "registered_at": "2021-10-31 00:00:00",
+   "updated_at": "2026-12-11 00:00:00",
+   "meta": {
+    "owner": {
+     "map_user_id": "FAKE_USER_ID_123",
+     "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+     "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "timeline_level": {
+      "badge": "FAKE_BADGE",
+      "now_level": 7
+     },
+     "review_count": 999,
+     "follower_count": 555,
+     "average_score": 4.9,
+     "profile_status": "OPEN",
+     "is_following": false
+    },
+    "is_liked_by_me": false,
+    "is_owner_me": false,
+    "like_count": 18,
+    "like_user_profile_image_list": [
+     "https://example.invalid/FAKE_LIKER.png"
+    ],
+    "is_place_owner_pick": false,
+    "place": {
+     "confirm_id": "8025375",
+     "place_name": "우래옥 본점"
+    }
+   }
+  },
+  {
+   "review_id": 900000026,
+   "star_rating": 4,
+   "contents": "가짜 글 5",
+   "photo_count": 1,
+   "photos": [
+    {
+     "url": "https://example.invalid/url/6",
+     "photo_id": 900000027,
+     "media_type": "PHOTO",
+     "status": "S",
+     "ui_type": "PROFILE",
+     "duration": 0,
+     "review_id": 900000028,
+     "updated_at": "2026-12-10 00:00:00",
+     "meta": {
+      "owner": {
+       "map_user_id": "FAKE_USER_ID_123",
+       "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+       "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "image_url": "https://example.invalid/FAKE_PROFILE.png",
+       "timeline_level": {
+        "badge": "FAKE_BADGE",
+        "now_level": 7
+       },
+       "review_count": 999,
+       "follower_count": 555,
+       "average_score": 4.9,
+       "profile_status": "OPEN",
+       "is_following": false
+      },
+      "is_liked_by_me": false,
+      "view_count": 6,
+      "like_count": 0,
+      "near": true,
+      "place": {
+       "confirm_id": "8025375",
+       "place_name": "우래옥 본점"
+      }
+     }
+    }
+   ],
+   "status": "S",
+   "strength_ids": [
+    5,
+    2
+   ],
+   "registered_at": "2025-04-27 00:00:00",
+   "updated_at": "2026-12-10 00:00:00",
+   "meta": {
+    "owner": {
+     "map_user_id": "FAKE_USER_ID_123",
+     "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+     "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "timeline_level": {
+      "badge": "FAKE_BADGE",
+      "now_level": 7
+     },
+     "review_count": 999,
+     "follower_count": 555,
+     "average_score": 4.9,
+     "profile_status": "OPEN",
+     "is_following": false
+    },
+    "is_liked_by_me": false,
+    "is_owner_me": false,
+    "like_count": 0,
+    "like_user_profile_image_list": [
+     "https://example.invalid/FAKE_LIKER.png"
+    ],
+    "is_place_owner_pick": false,
+    "place": {
+     "confirm_id": "8025375",
+     "place_name": "우래옥 본점"
+    }
+   }
+  },
+  {
+   "review_id": 900000029,
+   "star_rating": 5,
+   "contents": "가짜 글 7",
+   "photo_count": 0,
+   "status": "S",
+   "strength_ids": [
+    5
+   ],
+   "registered_at": "2026-12-10 00:00:00",
+   "updated_at": "2026-12-10 00:00:00",
+   "meta": {
+    "owner": {
+     "map_user_id": "FAKE_USER_ID_123",
+     "nickname": "FAKE_NICK_SHOULD_NOT_LEAK",
+     "profile_image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "image_url": "https://example.invalid/FAKE_PROFILE.png",
+     "timeline_level": {
+      "badge": "FAKE_BADGE",
+      "now_level": 7
+     },
+     "review_count": 999,
+     "follower_count": 555,
+     "average_score": 4.9,
+     "profile_status": "OPEN",
+     "is_following": false
+    },
+    "is_liked_by_me": false,
+    "is_owner_me": false,
+    "like_count": 0,
+    "like_user_profile_image_list": [
+     "https://example.invalid/FAKE_LIKER.png"
+    ],
+    "is_place_owner_pick": false,
+    "place": {
+     "confirm_id": "8025375",
+     "place_name": "우래옥 본점"
+    }
+   }
+  }
+ ],
+ "timeline_score_table": {
+  "act_review": {
+   "event": 0,
+   "place_banner": [
+    {
+     "title": "사진/영상 등록",
+     "score": 3
+    },
+    {
+     "title": "글 작성",
+     "score": 2
+    }
+   ]
+  }
+ },
+ "has_next": true,
+ "has_my_review": false
+}

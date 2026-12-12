@@ -1,0 +1,54 @@
+{
+ "status": "OK",
+ "route": {
+  "properties": {
+   "totalDistance": 800,
+   "totalTime": 660,
+   "landingUrl": "https://map.kakao.com/?target=walk"
+  },
+  "legs": [
+   {
+    "properties": {
+     "distance": 800,
+     "time": 660
+    },
+    "steps": [
+     {
+      "properties": {
+       "distance": 300,
+       "guidance": "직진",
+       "time": 200,
+       "x": 127,
+       "y": 37
+      },
+      "path": {
+       "points": [
+        [
+         127,
+         37
+        ]
+       ]
+      }
+     },
+     {
+      "properties": {
+       "distance": 500,
+       "guidance": "우회전",
+       "time": 460,
+       "x": 127,
+       "y": 37
+      },
+      "path": {
+       "points": [
+        [
+         127,
+         37
+        ]
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

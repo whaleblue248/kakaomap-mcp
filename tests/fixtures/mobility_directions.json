@@ -1,0 +1,75 @@
+{
+ "trans_id": "x",
+ "routes": [
+  {
+   "result_code": 0,
+   "result_msg": "길찾기 성공",
+   "summary": {
+    "origin": {
+     "name": "",
+     "x": 127,
+     "y": 37
+    },
+    "destination": {
+     "name": "",
+     "x": 127,
+     "y": 37
+    },
+    "waypoints": [],
+    "priority": "RECOMMEND",
+    "bound": {},
+    "fare": {
+     "taxi": 15800,
+     "toll": 0
+    },
+    "distance": 9800,
+    "duration": 1500
+   },
+   "sections": [
+    {
+     "distance": 9800,
+     "duration": 1500,
+     "bound": {},
+     "roads": [
+      {
+       "name": "세종대로",
+       "distance": 3000,
+       "duration": 400,
+       "traffic_speed": 30,
+       "traffic_state": 2,
+       "vertexes": [
+        127,
+        37,
+        127.1,
+        37.1
+       ]
+      },
+      {
+       "name": "한남대로",
+       "distance": 6800,
+       "duration": 1100,
+       "traffic_speed": 25,
+       "traffic_state": 3,
+       "vertexes": [
+        127.1,
+        37.1
+       ]
+      }
+     ],
+     "guides": [
+      {
+       "name": "출발지",
+       "x": 127,
+       "y": 37,
+       "distance": 0,
+       "duration": 0,
+       "type": 100,
+       "guidance": "출발지",
+       "road_index": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

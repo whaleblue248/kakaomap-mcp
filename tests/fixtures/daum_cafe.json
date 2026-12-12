@@ -1,0 +1,17 @@
+{
+ "meta": {
+  "total_count": 1,
+  "pageable_count": 1,
+  "is_end": true
+ },
+ "documents": [
+  {
+   "title": "카페 글",
+   "contents": "내용",
+   "url": "https://cafe.example.invalid/1",
+   "cafename": "가짜카페",
+   "thumbnail": "",
+   "datetime": "2026-12-01T00:00:00.000+09:00"
+  }
+ ]
+}

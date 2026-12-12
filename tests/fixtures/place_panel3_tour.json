@@ -1,0 +1,389 @@
+{
+ "visitor": {
+  "sunday_uv": [
+   -1,
+   -1
+  ],
+  "monday_uv": [
+   -1,
+   -1
+  ],
+  "tuesday_uv": [
+   -1,
+   -1
+  ],
+  "wednesday_uv": [
+   -1,
+   -1
+  ],
+  "thursday_uv": [
+   -1,
+   -1
+  ],
+  "friday_uv": [
+   -1,
+   -1
+  ],
+  "saturday_uv": [
+   -1,
+   -1
+  ],
+  "max_uv": 27473,
+  "updated_at": "2026-12-12 01:23:39"
+ },
+ "themes": [
+  {
+   "title": "가짜 테마 26",
+   "description": "가짜 설명 22",
+   "view_count": 1000,
+   "places": [
+    {
+     "confirm_id": "18619553",
+     "name": "경복궁",
+     "review_score": 4.8,
+     "review_count": 923
+    },
+    {
+     "confirm_id": "10305191",
+     "name": "덕수궁",
+     "review_score": 4.8,
+     "review_count": 748
+    }
+   ]
+  },
+  {
+   "title": "가짜 테마 27",
+   "description": "가짜 설명 23",
+   "view_count": 1000,
+   "places": [
+    {
+     "confirm_id": "18619553",
+     "name": "경복궁",
+     "review_score": 4.8,
+     "review_count": 923
+    },
+    {
+     "confirm_id": "11156260",
+     "name": "창경궁",
+     "review_score": 4.9,
+     "review_count": 567
+    }
+   ]
+  }
+ ],
+ "ai_mate": {
+  "summary": {
+   "title": "가짜 요약 21",
+   "contents": []
+  },
+  "bottom_sheet": {
+   "summary": "가짜 설명 24"
+  },
+  "blog_summaries": [
+   {
+    "title": "분위기",
+    "keywords": [
+     "가짜 키워드 22",
+     "가짜 키워드 23"
+    ]
+   },
+   {
+    "title": "방문 목적",
+    "keywords": [
+     "가짜 키워드 24",
+     "가짜 키워드 25"
+    ]
+   }
+  ]
+ },
+ "restrict": {
+  "blog": {
+   "is_restrict": false
+  },
+  "review_read": {
+   "is_restrict": false
+  },
+  "photo": {
+   "is_restrict": false
+  },
+  "ranking": {
+   "is_restrict": false
+  }
+ },
+ "summary": {
+  "confirm_id": "18619553",
+  "name": "경복궁",
+  "status": "Y",
+  "category": {
+   "name1": "여행",
+   "name2": "관광,명소",
+   "name3": "문화유적",
+   "name4": "고궁,궁"
+  },
+  "point": {
+   "lon": 126.97689673653133,
+   "lat": 37.57761238704248
+  },
+  "address": {
+   "disp": "서울 종로구 사직로 161 1층 (세종로)",
+   "jibun": "세종로 1-1",
+   "road": "서울 종로구 사직로 161 1층",
+   "base_zone_no": "03045"
+  },
+  "road_view": {
+   "point": {
+    "lon": 126.97689240426989,
+    "lat": 37.57697808621886
+   }
+  },
+  "regions": [
+   {
+    "depth": 1,
+    "id": "I",
+    "name": "서울"
+   },
+   {
+    "depth": 2,
+    "id": "I1022",
+    "name": "종로구"
+   },
+   {
+    "depth": 3,
+    "id": "I10223100",
+    "name": "세종로"
+   }
+  ],
+  "homepages": [
+   "https://example.invalid/25"
+  ],
+  "related_links": {
+   "primary_links": [
+    {
+     "url": "https://example.invalid/26"
+    }
+   ]
+  },
+  "phone_numbers": [
+   {
+    "tel": "02-3700-3900"
+   },
+   {
+    "tel": "02-738-9171"
+   }
+  ],
+  "payments": [],
+  "main_photo_url": "가짜 설명 27"
+ },
+ "open_hours": {
+  "headline": {
+   "code": "CLOSED",
+   "display_text": "운영 마감",
+   "display_text_info": "내일 09:00 오픈"
+  },
+  "headline_addition": {
+   "day_time_desc": "입장마감 16:00"
+  },
+  "week_from_today": {
+   "days_off_desc": "가짜 설명 28",
+   "week_periods": [
+    {
+     "days": [
+      {
+       "day_of_the_week_desc": "토(12/12)",
+       "on_days": {
+        "start_end_time_desc": "09:00 ~ 17:00"
+       }
+      },
+      {
+       "day_of_the_week_desc": "일(12/13)",
+       "on_days": {
+        "start_end_time_desc": "09:00 ~ 17:00"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "all": {
+   "days_off_desc": "가짜 설명 29",
+   "periods": [
+    {
+     "period_title": "매년 1월 1일 ~ 2월 29일",
+     "day_time_desc": "입장마감 16:00",
+     "days": [
+      {
+       "day_of_the_week": "월",
+       "on_days": {
+        "start_end_time_desc": "09:00 ~ 17:00"
+       }
+      },
+      {
+       "day_of_the_week": "수",
+       "on_days": {
+        "start_end_time_desc": "09:00 ~ 17:00"
+       }
+      }
+     ]
+    },
+    {
+     "period_title": "매년 3월 1일 ~ 5월 31일",
+     "day_time_desc": "입장마감 17:00",
+     "days": [
+      {
+       "day_of_the_week": "월",
+       "on_days": {
+        "start_end_time_desc": "09:00 ~ 18:00"
+       }
+      },
+      {
+       "day_of_the_week": "수",
+       "on_days": {
+        "start_end_time_desc": "09:00 ~ 18:00"
+       }
+      }
+     ]
+    }
+   ],
+   "all_days_off_info": "매주 화요일"
+  }
+ },
+ "photos": {
+  "counts": {
+   "total": 1673,
+   "mystore": 0,
+   "vendor": 0,
+   "vod": 8,
+   "kakaomap_review": 582,
+   "food": 0,
+   "indoor": 89,
+   "outdoor": 940,
+   "menu": 0
+  }
+ },
+ "blog_review": {
+  "review_count": 1629
+ },
+ "kakaomap_review": {
+  "score_set": {
+   "review_count": 923,
+   "total_score": 4424,
+   "average_score": 4.8,
+   "photo_count": 582,
+   "strength_counts": [
+    {
+     "id": 9,
+     "count": 358
+    },
+    {
+     "id": 15,
+     "count": 280
+    }
+   ]
+  },
+  "strength_description": [
+   {
+    "id": 9,
+    "name": "뷰"
+   },
+   {
+    "id": 15,
+    "name": "시설"
+   }
+  ]
+ },
+ "find_way": {
+  "subway": {
+   "station_simple_name": "경복궁역",
+   "exit_num": "5",
+   "to_exit_distance": 274,
+   "subway_list": [
+    {
+     "subway_line_icon_name": "3"
+    }
+   ],
+   "to_exit_minute": 5
+  }
+ },
+ "trend_rank": {},
+ "place_add_info": {
+  "facilities": {
+   "is_parking": false,
+   "is_pet": true,
+   "is_fordisabled": true,
+   "is_kidzone": false,
+   "is_smokingroom": false
+  },
+  "store_facility_icons": [
+   {
+    "text": "반려견동반"
+   },
+   {
+    "text": "휠체어사용"
+   }
+  ],
+  "tags": [
+   "나들이",
+   "단풍명소"
+  ],
+  "simple_parking_infos": {
+   "texts": [
+    "유료 주차"
+   ],
+   "summary": "가짜 설명 30"
+  },
+  "full_detail_infos": [
+   {
+    "title": "주차 정보",
+    "summary": "가짜 설명 31",
+    "items": [
+     {
+      "icon": {
+       "text": "주차 가능"
+      },
+      "tags": {
+       "text": "유료"
+      },
+      "contents": [
+       {
+        "label": "주차 가능"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "입장 정보",
+    "items": [
+     {
+      "icon": {
+       "text": "유료입장"
+      },
+      "contents": [
+       {
+        "label": "유료입장"
+       }
+      ]
+     },
+     {
+      "icon": {
+       "text": "사전예약"
+      },
+      "contents": [
+       {
+        "label": "사전예약"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "simple_detail_infos": [
+   {
+    "text": "유료입장"
+   },
+   {
+    "text": "사전예약"
+   }
+  ]
+ }
+}

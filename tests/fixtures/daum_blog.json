@@ -1,0 +1,17 @@
+{
+ "meta": {
+  "total_count": 2,
+  "pageable_count": 2,
+  "is_end": true
+ },
+ "documents": [
+  {
+   "title": "<b>가짜</b> 냉면 후기",
+   "contents": "맛있는 &quot;냉면&quot;",
+   "url": "https://blog.example.invalid/1",
+   "blogname": "FAKE_BLOGNAME_SHOULD_NOT_LEAK",
+   "thumbnail": "https://example.invalid/t.png",
+   "datetime": "2026-12-01T00:00:00.000+09:00"
+  }
+ ]
+}

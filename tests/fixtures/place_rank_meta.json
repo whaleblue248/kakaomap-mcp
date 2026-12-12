@@ -1,0 +1,24 @@
+{
+ "category_or_menu": [
+  {
+   "value": "category_all",
+   "name": "전체",
+   "description": "전체 (디폴트)"
+  },
+  {
+   "value": "category_all_visit",
+   "name": "전체",
+   "description": "전체"
+  },
+  {
+   "value": "menu_finedining",
+   "name": "파인다이닝",
+   "description": "파인다이닝"
+  }
+ ],
+ "depth1_regions_for_show_depth3_region": [
+  "B",
+  "I",
+  "K"
+ ]
+}

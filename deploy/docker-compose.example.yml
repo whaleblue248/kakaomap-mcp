@@ -1,0 +1,20 @@
+# 예: secrets/ 에 kakao_rest_api_key, http_bearer 두 파일을 만들고 (chmod 600)  docker compose -f deploy/docker-compose.example.yml up -d
+services:
+  kakaomap:
+    build: {context: .., dockerfile: deploy/Dockerfile}
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      KAKAO_REST_API_KEY_FILE: /run/secrets/kakao_rest_api_key
+      KAKAOMAP_HTTP_BEARER_FILE: /run/secrets/http_bearer
+      KAKAOMAP_ENABLE_PLACE_DETAIL: "1"
+    secrets: [kakao_rest_api_key, http_bearer]
+    volumes: [kakaomap-data:/data]
+    ports: ["127.0.0.1:7985:7985"]
+secrets:
+  kakao_rest_api_key: {file: ../secrets/kakao_rest_api_key}
+  http_bearer: {file: ../secrets/http_bearer}
+volumes:
+  kakaomap-data: {}

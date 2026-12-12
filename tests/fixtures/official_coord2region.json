@@ -1,0 +1,21 @@
+{
+ "meta": {
+  "total_count": 2
+ },
+ "documents": [
+  {
+   "region_type": "B",
+   "address_name": "서울특별시 중구 주교동",
+   "code": "1114016200",
+   "x": 126.99,
+   "y": 37.56
+  },
+  {
+   "region_type": "H",
+   "address_name": "서울특별시 중구 을지로동",
+   "code": "1114060500",
+   "x": 126.99,
+   "y": 37.56
+  }
+ ]
+}

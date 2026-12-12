@@ -1,0 +1,146 @@
+{
+ "regions": [
+  {
+   "depth": 1,
+   "id": "I",
+   "name": "서울"
+  },
+  {
+   "depth": 2,
+   "id": "I1023",
+   "name": "중구"
+  },
+  {
+   "depth": 3,
+   "id": "I10233500",
+   "name": "주교동"
+  }
+ ],
+ "analyzed_at": 1797061744,
+ "items": [
+  {
+   "rank": 1,
+   "confirm_id": 8025375,
+   "name": "우래옥 본점",
+   "lat": 37.56821060180664,
+   "lon": 126.99871826171875,
+   "category_name": "냉면",
+   "review_status": "NORMAL",
+   "review_count": 1731,
+   "review_rating": 4.05,
+   "thumbnail": "https://example.invalid/review-photo.jpg",
+   "mystore_verified": false,
+   "regions": [
+    {
+     "depth": 1,
+     "id": "I",
+     "name": "서울"
+    },
+    {
+     "depth": 2,
+     "id": "I1023",
+     "name": "중구"
+    },
+    {
+     "depth": 3,
+     "id": "I10233500",
+     "name": "주교동"
+    }
+   ],
+   "analyzed_info": {
+    "rank_change": 0,
+    "hot_rank": false,
+    "click_count_increase_rate": 0,
+    "dest_count_increase_rate": 0
+   }
+  },
+  {
+   "rank": 2,
+   "confirm_id": 8050105,
+   "name": "은주정",
+   "lat": 37.56867218017578,
+   "lon": 126.999755859375,
+   "category_name": "삼겹살",
+   "review_status": "NORMAL",
+   "review_count": 303,
+   "review_rating": 3.18,
+   "thumbnail": "https://example.invalid/review-photo.jpg",
+   "mystore_verified": false,
+   "bizconnect_infos": [
+    {
+     "connect_type": "DELIVERY"
+    },
+    {
+     "connect_type": "BENEFIT"
+    }
+   ],
+   "bizconnect_info_list": [
+    {
+     "connect_type": "DELIVERY"
+    },
+    {
+     "connect_type": "BENEFIT"
+    }
+   ],
+   "regions": [
+    {
+     "depth": 1,
+     "id": "I",
+     "name": "서울"
+    },
+    {
+     "depth": 2,
+     "id": "I1023",
+     "name": "중구"
+    },
+    {
+     "depth": 3,
+     "id": "I10233500",
+     "name": "주교동"
+    }
+   ],
+   "analyzed_info": {
+    "rank_change": -1,
+    "hot_rank": false,
+    "click_count_increase_rate": 1,
+    "dest_count_increase_rate": -1
+   }
+  },
+  {
+   "rank": 3,
+   "confirm_id": 1823547438,
+   "name": "헬카페뮤직",
+   "lat": 37.567989349365234,
+   "lon": 126.99897003173828,
+   "category_name": "카페",
+   "review_status": "NORMAL",
+   "review_count": 87,
+   "review_rating": 3.93,
+   "thumbnail": "https://example.invalid/review-photo.jpg",
+   "mystore_verified": true,
+   "regions": [
+    {
+     "depth": 1,
+     "id": "I",
+     "name": "서울"
+    },
+    {
+     "depth": 2,
+     "id": "I1023",
+     "name": "중구"
+    },
+    {
+     "depth": 3,
+     "id": "I10233500",
+     "name": "주교동"
+    }
+   ],
+   "analyzed_info": {
+    "rank_change": 1,
+    "hot_rank": false,
+    "click_count_increase_rate": 2,
+    "dest_count_increase_rate": -2
+   }
+  }
+ ]
+}

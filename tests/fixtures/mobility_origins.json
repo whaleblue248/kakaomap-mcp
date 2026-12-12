@@ -1,0 +1,23 @@
+{
+ "trans_id": "x",
+ "routes": [
+  {
+   "result_code": 0,
+   "result_msg": "성공",
+   "key": "0",
+   "summary": {
+    "distance": 5000,
+    "duration": 900
+   }
+  },
+  {
+   "result_code": 0,
+   "result_msg": "성공",
+   "key": "1",
+   "summary": {
+    "distance": 7000,
+    "duration": 1300
+   }
+  }
+ ]
+}

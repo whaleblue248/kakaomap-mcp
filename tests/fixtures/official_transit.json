@@ -1,0 +1,86 @@
+{
+ "status": "OK",
+ "properties": {
+  "total": 2,
+  "landingURL": "https://map.kakao.com/?target=traffic"
+ },
+ "routes": [
+  {
+   "properties": {
+    "type": "SUBWAY",
+    "totalDistance": 12000,
+    "totalTime": 2700,
+    "transfers": 1,
+    "fare": {
+     "value": 1550,
+     "min": 1550,
+     "max": 1550
+    }
+   },
+   "steps": [
+    {
+     "properties": {
+      "type": "WALKING",
+      "distance": 300,
+      "time": 240,
+      "guidance": "걷기"
+     },
+     "path": {
+      "points": [
+       [
+        127,
+        37
+       ]
+      ]
+     }
+    },
+    {
+     "properties": {
+      "type": "SUBWAY",
+      "distance": 11000,
+      "time": 2200,
+      "stops": [
+       {
+        "name": "홍대입구"
+       },
+       {
+        "name": "을지로입구"
+       },
+       {
+        "name": "을지로4가"
+       }
+      ],
+      "vehicles": [
+       {
+        "type": "수도권",
+        "name": "2호선"
+       }
+      ]
+     },
+     "path": {
+      "points": [
+       [
+        127,
+        37
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "properties": {
+    "type": "BUS",
+    "totalDistance": 13000,
+    "totalTime": 3300,
+    "transfers": 0,
+    "fare": {
+     "value": 1500,
+     "min": 1500,
+     "max": 1500
+    }
+   },
+   "steps": []
+  }
+ ]
+}
